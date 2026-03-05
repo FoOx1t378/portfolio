@@ -1,0 +1,215 @@
+html[data-theme="dark"] {
+    .project {
+        margin-top: 50px;
+
+        &__info {
+            display: flex;
+            flex-direction: column;
+            gap: 35px;
+
+            &_title {
+                font-family: "Roboto";
+                color: #70FF00;
+                font-weight: 700;
+                font-size: 30px;
+
+                &_span {
+                    color: #fff;
+                }
+            }
+
+            &_repos {
+                align-items: center;
+                justify-content: center;
+                display: flex;
+                flex-wrap: wrap;
+
+                &_item {
+                    position: relative;
+                    font-family: "Roboto";
+                    font-weight: 700;
+                    font-size: 30px;
+                    color: #fff;
+                    transition: 0.3s;
+                    border: #7e7e7e 1px solid;
+                    padding: 3px;
+                    border-radius: 15px;
+                    width: 555px;
+                    height: 300px;
+                    background: url("./../img/github_finder.png") center / cover;
+
+                    &_icon {
+                        display: flex;
+                        justify-content: center;
+                        align-items: center;
+                        width: 555px;
+                        height: 300px;
+                        transition: 0.5s;
+                        opacity: 0;
+
+                        &:hover {
+                            opacity: 1;
+                            background: rgba(70, 70, 70, 0.315);
+                        }
+                    }
+
+
+                    &:hover {
+                        border: 1px solid #70FF00;
+                        color: #5c5c5c;
+                    }
+
+                    &_span {
+
+                        border-radius: 0 0 15px 15px;
+                        width: 100%;
+                        background: rgba(102, 100, 100, 0.651);
+                        position: absolute;
+                        bottom: 0;
+                        left: 0;
+                        padding: 20px 5px 20px 10px;
+                    }
+
+                    &_img {
+                        display: flex;
+                        align-items: center;
+                        justify-content: center;
+                        border-radius: 15px;
+                        width: 555px;
+                        height: 300px;
+                        border: 1px solid #7e7e7e;
+                        transition: 0.5s;
+
+                    }
+
+                    &_name {
+                        position: absolute;
+                        border-radius: 0 0 15px 15px;
+                        bottom: 0;
+                        left: 0;
+                        width: 100%;
+                        padding: 5px 5px 1px 10px;
+                        background: rgba(126, 126, 126, 0.651);
+
+                        // &_title {
+                        //     font-family: "Roboto";
+                        //     font-weight: 700;
+                        //     font-size: 30px;
+                        //     color: #fff;
+                        // }
+                    }
+                }
+
+
+            }
+        }
+    }
+}
+html[data-theme="light"] {
+.project {
+    margin-top: 50px;
+
+    &__info {
+        display: flex;
+        flex-direction: column;
+        gap: 35px;
+
+        &_title {
+            font-family: "Roboto";
+            color:#0367da;
+            font-weight: 700;
+            font-size: 45px;
+
+            &_span {
+                color: #0367da;
+            }
+        }
+
+        &_repos {
+            align-items: center;
+            justify-content: center;
+            display: flex;
+            flex-wrap: wrap;
+
+            &_item {
+                position: relative;
+                font-family: "Roboto";
+                font-weight: 700;
+                font-size: 30px;
+                color: #fff;
+                transition: 0.3s;
+                border: #7e7e7e 1px solid;
+                padding: 3px;
+                border-radius: 15px;
+                width: 555px;
+                height: 300px;
+                background: url("./../img/github_finder.png") center / cover;
+
+                &_icon {
+                    display: flex;
+                    justify-content: center;
+                    align-items: center;
+                    width: 550px;
+                    height: 300px;
+                    transition: 0.5s;
+                    opacity: 0;
+
+                    &:hover {
+                        opacity: 1;
+                        background: rgba(70, 70, 70, 0.315);
+                        
+                    }
+                }
+
+
+                &:hover {
+                    border: 1px solid #0367da;
+                    color: #5c5c5c;
+                }
+
+                &_span {
+
+                    border-radius: 0 0 15px 15px;
+                    width: 100%;
+                    background: rgba(102, 100, 100, 0.651);
+                    position: absolute;
+                    bottom: 0;
+                    left: 0;
+                    padding: 20px 5px 20px 10px;
+                }
+
+                &_img {
+                    display: flex;
+                    align-items: center;
+                    justify-content: center;
+                    border-radius: 15px;
+                    width: 555px;
+                    height: 300px;
+                    border: 1px solid #7e7e7e;
+                    transition: 0.5s;
+
+                }
+
+                &_name {
+                    position: absolute;
+                    border-radius: 0 0 15px 15px;
+                    bottom: 0;
+                    left: 0;
+                    width: 100%;
+                    padding: 5px 5px 1px 10px;
+                    background: rgba(126, 126, 126, 0.651);
+
+                    // &_title {
+                    //     font-family: "Roboto";
+                    //     font-weight: 700;
+                    //     font-size: 30px;
+                    //     color: #fff;
+                    // }
+                }
+            }
+
+
+        }
+    }
+}
+}
