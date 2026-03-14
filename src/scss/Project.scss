@@ -1,11 +1,12 @@
 html[data-theme="dark"] {
     .project {
         margin-top: 50px;
+        height: 800px;
 
         &__info {
             display: flex;
             flex-direction: column;
-            gap: 35px;
+            gap: 40px;
 
             &_title {
                 font-family: "Roboto";

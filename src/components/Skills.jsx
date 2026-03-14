@@ -12,15 +12,15 @@ const Skills = ({ items }) => {
                     <h3 className="skills__info_title">
                         {t("skills")} <span className="skills__info_title_span">{ `()` }</span>
                     </h3>
-                    <li className="skills__info_lang">
+                    <ul className="skills__info_lang">
                         {
                             items?.map((item) => (
-                                <ul className="skills__info_lang_item" key={item.id}>
+                                <li className="skills__info_lang_item" key={item.id}>
                                     <img src={item.img} alt="" />
-                                </ul>
+                                </li>
                             ))
                         }
-                    </li>
+                    </ul>
                 </div>
             </div>
         </div>

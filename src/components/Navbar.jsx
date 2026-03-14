@@ -37,23 +37,23 @@ const Navbar = () => {
                             <span className={s.header__nav_logo_span}>Pak</span>FoOx1t
                         </h2>
                     </div>
-                    <li className={s.header__nav_list}>
-                        <ul className={s.header__nav_list_item}>
+                    <ul className={s.header__nav_list}>
+                        <li className={s.header__nav_list_item}>
                             <a href="#about" className={s.header__nav_list_item_link}>
                                 {t("aboutme")}
                             </a>
-                        </ul>
-                        <ul className={s.header__nav_list_item}>
+                        </li>
+                        <li className={s.header__nav_list_item}>
                             <a href="#skills" className={s.header__nav_list_item_link}>
                                 {t("skills")}
                             </a>
-                        </ul>
-                        <ul className={s.header__nav_list_item}>
+                        </li>
+                        <li className={s.header__nav_list_item}>
                             <a href="#project" className={s.header__nav_list_item_link}>
                                 {t("project")}
                             </a>
-                        </ul>
-                    </li>
+                        </li>
+                    </ul>
                     <li className={s.header__nav_social}>
                         <ul className={s.header__nav_social_media}>
                             <a href="" className={s.header__nav_social_media_link}>
@@ -69,14 +69,14 @@ const Navbar = () => {
                             {language}
                         </button>
                     </form>
-                    <form action="" className={s.header__nav_theme}>
+                    {/* <form action="" className={s.header__nav_theme}>
                           <button  className={s.header__nav_theme_btn} type="button" onClick={() => handlerDarkTheme()}>
                             {t("themeDark")}
                         </button>
                         <button className={s.header__nav_theme_btn} type="button" onClick={() => handlerLightTheme()}>
                             {t("themeLight")}
                         </button>
-                    </form>
+                    </form> */}
                 </div>
             </div>
         </div>

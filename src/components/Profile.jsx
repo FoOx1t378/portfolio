@@ -28,7 +28,7 @@ const Profile = () => {
                   <p className="profile__info_right_desc_exp_time">
                     {t("exp")}
                   </p>
-                  <span className='profile__info_right_desc_exp_project_span'> 2 </span>
+                  <span className='profile__info_right_desc_exp_project_span'> 1 </span>
                   <p className="profile__info_right_desc_exp_project">
                     {t("projectMade")}
                   </p>
@@ -54,7 +54,7 @@ const Profile = () => {
       <div className="about" id="about">
         <div className="container">
           <div className="about__info">
-            <div className="about__info_right">
+            <div className="about__info_right"> 
               <h3 className="about__info_right_title">
                 {t("aboutme")} <span className='about__info_right_title_span'> {" () "} </span>
               </h3>
