@@ -69,14 +69,6 @@ const Navbar = () => {
                             {language}
                         </button>
                     </form>
-                    {/* <form action="" className={s.header__nav_theme}>
-                          <button  className={s.header__nav_theme_btn} type="button" onClick={() => handlerDarkTheme()}>
-                            {t("themeDark")}
-                        </button>
-                        <button className={s.header__nav_theme_btn} type="button" onClick={() => handlerLightTheme()}>
-                            {t("themeLight")}
-                        </button>
-                    </form> */}
                 </div>
             </div>
         </div>

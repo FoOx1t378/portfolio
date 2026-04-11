@@ -68,7 +68,7 @@ const Profile = () => {
                   <h3 className="about__info_left_desc_text_title">
                   {t("job")}
                 </h3>
-                <a href=""className="about__info_left_desc_text_p">
+                <a href="#project" className="about__info_left_desc_text_p">
                   {t("project")}
                 </a>
                 </div>
